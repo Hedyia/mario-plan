@@ -1,0 +1,218 @@
+{
+ "reels": [
+  {
+   "slug": "2026-12-02-reel-pov-mareed-adeem",
+   "theme": "coral",
+   "music": "pluck_guitar",
+   "cover_at": 1.8,
+   "scenes": [
+    {
+     "type": "pov",
+     "dur": 3.4,
+     "bg": "grid",
+     "title": [
+      "مريض داخل بيقولك:",
+      "«أنا جيتلك قبل كده»"
+     ],
+     "emoji": "🫣",
+     "size": 84
+    },
+    {
+     "type": "checklist",
+     "dur": 7.3,
+     "bg": "paper",
+     "kicker": "والتدوير على ملفه القديم:",
+     "mode": "fail",
+     "gap": 1.7,
+     "items": [
+      {
+       "t": "الدفتر",
+       "r": "فيه 4 بنفس الاسم",
+       "e": "📒"
+      },
+      {
+       "t": "دولاب الملفات",
+       "r": "الملف مش في مكانه",
+       "e": "🗄️"
+      },
+      {
+       "t": "«فاكر إمتى يا أستاذ؟»",
+       "r": "«كان في الصيف… تقريبًا»",
+       "e": "🤷"
+      }
+     ]
+    },
+    {
+     "type": "kinetic",
+     "dur": 3.4,
+     "bg": "solid",
+     "lines": [
+      "المريض مستني",
+      "والملف القديم",
+      "مستخبي."
+     ],
+     "hl": 2,
+     "size": 112,
+     "beat": 0.5
+    },
+    {
+     "type": "punch",
+     "dur": 4.0,
+     "title": [
+      "تكتب اسمه…",
+      "وكل زياراته قدامك"
+     ],
+     "size": 90,
+     "body_html": "ملفات المرضى في <span class=\"ltr\" style=\"font-weight:600;color:#fff;white-space:nowrap\">Aura Clinic CRM</span> متاحة في كل الباقات."
+    },
+    {
+     "type": "endcard",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-04-reel-leh-mabyerga3sh",
+   "theme": "rose",
+   "music": "chill_hop",
+   "cover_at": 1.7,
+   "scenes": [
+    {
+     "type": "kinetic",
+     "dur": 3.7,
+     "bg": "solid",
+     "kicker": "سؤال لكل دكتور",
+     "lines": [
+      "مريض كشف مرة…",
+      "ومرجعش تاني.",
+      "ليه؟"
+     ],
+     "hl": 2,
+     "size": 104,
+     "beat": 0.55
+    },
+    {
+     "type": "checklist",
+     "dur": 7.6,
+     "bg": "grid",
+     "kicker": "غالبًا بسبب واحدة من دول:",
+     "mode": "fail",
+     "gap": 1.75,
+     "items": [
+      {
+       "t": "استنى ساعة ومحدش كلمه",
+       "r": "ومشي وهو متضايق",
+       "e": "⏳"
+      },
+      {
+       "t": "حكى حكايته من الأول",
+       "r": "الملف القديم مكانش قدام الدكتور",
+       "e": "📂"
+      },
+      {
+       "t": "محدش فكّره بالمتابعة",
+       "r": "فنسي… وراح لدكتور تاني",
+       "e": "📅"
+      }
+     ]
+    },
+    {
+     "type": "kinetic",
+     "dur": 3.8,
+     "lines": [
+      "المريض مش بيرجع",
+      "للدكتور الشاطر بس.",
+      "بيرجع للعيادة المنظمة."
+     ],
+     "hl": 2,
+     "size": 92,
+     "beat": 0.55
+    },
+    {
+     "type": "punch",
+     "dur": 4.4,
+     "title": [
+      "ملفه قدامك،",
+      "ومعاده متسجل،",
+      "وتذكير بيوصله"
+     ],
+     "size": 84,
+     "body_html": "في <span class=\"ltr\" style=\"font-weight:600;color:#fff;white-space:nowrap\">Aura Clinic CRM</span> ملفات المرضى والإشعارات في كل الباقات، والمواعيد من باقة <span class=\"ltr\">Starter</span> وأعلى."
+    },
+    {
+     "type": "endcard",
+     "dur": 2.8
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-07-reel-ehsebha-malafat",
+   "theme": "blue",
+   "music": "warm_pad",
+   "cover_at": 1.6,
+   "scenes": [
+    {
+     "type": "kinetic",
+     "dur": 3.4,
+     "bg": "grid",
+     "kicker": "احسبها معانا",
+     "lines": [
+      "كام ورقة",
+      "بتتفتح في عيادتك",
+      "في السنة؟"
+     ],
+     "hl": 2,
+     "size": 110,
+     "beat": 0.5
+    },
+    {
+     "type": "counter",
+     "dur": 4.2,
+     "bg": "solid",
+     "kicker": "لو بتشتغل 6 أيام في الأسبوع",
+     "to": 26,
+     "unit": "يوم شغل في الشهر تقريبًا",
+     "body": "وكل يوم فيهم ملفات بتتفتح وورق بيتكتب."
+    },
+    {
+     "type": "formula",
+     "dur": 5.2,
+     "kicker": "الحسبة بتاعتك:",
+     "gap": 0.6,
+     "rows": [
+      [
+       "",
+       "عدد مرضاك في اليوم"
+      ],
+      [
+       "×",
+       "26 يوم"
+      ],
+      [
+       "×",
+       "12 شهر"
+      ],
+      [
+       "=",
+       "ورق لازم يتلاقي في ثانية"
+      ]
+     ]
+    },
+    {
+     "type": "punch",
+     "dur": 4.0,
+     "title": [
+      "ولما المريض يرجع،",
+      "ملفه يتفتح بالاسم"
+     ],
+     "size": 88,
+     "body_html": "ملفات المرضى في <span class=\"ltr\" style=\"font-weight:600;color:#fff;white-space:nowrap\">Aura Clinic CRM</span> متاحة في كل الباقات."
+    },
+    {
+     "type": "endcard",
+     "dur": 2.8
+    }
+   ]
+  }
+ ]
+}
