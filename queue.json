@@ -427,17 +427,148 @@
    "type": "story_video",
    "video_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/5b5be98e6b4c1dd00abe0c481ffc756889a1a5f5/2026-11-30-story-video/reel.mp4",
    "image_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/5b5be98e6b4c1dd00abe0c481ffc756889a1a5f5/2026-11-30-story/01.jpg"
-  }
- ],
- "backlog": [
+  },
   {
+   "date": "2026-12-01",
+   "slot": "feed",
+   "type": "carousel",
+   "title": "6 حاجات لازم تبقى في ملف كل مريض",
+   "image_urls": [
+    "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-01-malaf-kol-mareed/01.jpg",
+    "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-01-malaf-kol-mareed/02.jpg",
+    "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-01-malaf-kol-mareed/03.jpg",
+    "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-01-malaf-kol-mareed/04.jpg",
+    "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-01-malaf-kol-mareed/05.jpg",
+    "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-01-malaf-kol-mareed/06.jpg",
+    "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-01-malaf-kol-mareed/07.jpg",
+    "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-01-malaf-kol-mareed/08.jpg"
+   ],
+   "caption": "ملف المريض الناقص بيضيّع وقت في كل كشف: المريض يعيد حكايته، والدكتور يدوّر على آخر علاج.\nدي 6 حاجات لازم تبقى في ملف كل مريض:\n\n1. بيانات تواصل صحيحة\n2. الأمراض المزمنة والحساسية\n3. سبب كل زيارة بتاريخها\n4. التشخيص والعلاج\n5. معاد المتابعة\n6. اللي اتدفع واللي باقي\n\nفي Aura Clinic CRM ملفات المرضى وبروفايل المريض متاحة في كل الباقات، والفواتير من باقة Starter وأعلى.\n\nأنهي واحدة فيهم ناقصة في ملفاتك؟ اكتب رقمها في الكومنتات.\nاحفظ البوست، وابعته للسكرتيرة.\nتابعنا عشان كل يوم حاجة تسهّل إدارة عيادتك.\nابعتلنا وهنرد على كل استفساراتك.\n\n#ملف_المريض #إدارة_العيادات #عيادات #سكرتارية_طبية"
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "story",
+   "type": "story_video",
+   "video_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-01-story-video/reel.mp4",
+   "image_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-01-story/01.jpg"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "feed",
+   "title": "ريل موشن: POV «أنا جيتلك قبل كده»",
+   "type": "reel",
+   "source": "motion",
+   "video_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-02-reel-pov-mareed-adeem/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-02-reel-pov-mareed-adeem/cover.jpg",
+   "caption": "مريض داخل بيقولك: «أنا جيتلك قبل كده» 🫣\nوالتدوير يبدأ: الدفتر فيه 4 بنفس الاسم، والملف مش في مكانه، و«كان في الصيف… تقريبًا».\n\nالمريض فاكر إنك فاكر، بس اللي لازم يفتكر هو الملف.\nفي Aura Clinic CRM تكتب اسم المريض وتلاقي زياراته قدامك، وملفات المرضى متاحة في كل الباقات.\n\nمنشن السكرتيرة اللي عاشت الموقف ده 😄\nتابعنا عشان كل يوم حاجة تسهّل إدارة عيادتك.\nابعتلنا وهنرد على كل استفساراتك.\n\n#ملف_المريض #سكرتارية_طبية #عيادات #دكتور"
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "story",
+   "type": "story_video",
+   "video_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-02-story-video/reel.mp4",
+   "image_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-02-story/01.jpg"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "feed",
+   "type": "image",
+   "title": "ملف المريض الورق بعد سنة",
+   "image_urls": [
+    "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-03-malaf-waraq-ba3d-sana/01.jpg"
+   ],
+   "caption": "ملف المريض الورق بعد سنة: اتبل أو ضاع، أو الخط مش مقروء… وأول زيارة مش لاقيينها.\nوالمريض قاعد مستني والملف بيدوّروا عليه.\n\nالملف الورق مش بس بيضيع، ده كمان بياخد وقت في كل كشف.\nفي Aura Clinic CRM كل زيارة متسجلة بتاريخها في ملف المريض، وملفات المرضى متاحة في كل الباقات.\n\nملفاتك لسه ورق، ولا نقلتها؟ قولنا في الكومنتات، وابعت البوست لدكتور لسه شغال بالدولاب.\nتابعنا عشان كل يوم حاجة تسهّل إدارة عيادتك.\nابعتلنا وهنرد على كل استفساراتك.\n\n#ملف_المريض #إدارة_العيادات #عيادات #دكتور"
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "story",
+   "type": "story_video",
+   "video_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-03-story-video/reel.mp4",
+   "image_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-03-story/01.jpg"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "feed",
+   "title": "ريل موشن: ليه المريض مرجعش؟",
+   "type": "reel",
+   "source": "motion",
+   "video_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-04-reel-leh-mabyerga3sh/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-04-reel-leh-mabyerga3sh/cover.jpg",
+   "caption": "مريض كشف عندك مرة… ومرجعش تاني. ليه؟ 🤔\n\nغالبًا بسبب واحدة من دول:\n1. استنى ساعة ومحدش قاله دوره إمتى\n2. حكى حكايته من الأول، لأن ملفه القديم مكانش قدام الدكتور\n3. محدش فكّره بمعاد المتابعة، فنسي وراح لدكتور تاني\n\nالمريض مش بيرجع للدكتور الشاطر بس، بيرجع للعيادة المنظمة.\nفي Aura Clinic CRM ملفات المرضى والإشعارات في كل الباقات، والمواعيد من باقة Starter وأعلى.\n\nأنهي واحدة فيهم بتحصل عندك؟ اكتب رقمها في الكومنتات، وابعت الفيديو لدكتور صاحبك.\nتابعنا عشان كل يوم حاجة تسهّل إدارة عيادتك.\nابعتلنا وهنرد على كل استفساراتك.\n\n#تجربة_المريض #إدارة_العيادات #عيادات #دكتور"
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "story",
+   "type": "story_video",
+   "video_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-04-story-video/reel.mp4",
+   "image_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-04-story/01.jpg"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "feed",
    "title": "ريل موشن: تليفون الدكتور مبيبطّلش",
    "type": "reel",
    "source": "motion",
    "video_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/30ad5c794f33988822f20b84a67eae28fc83db93/backlog-reel-telephone-el-doctor/reel.mp4",
    "cover_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/85b75d8a355780164c6de4147f228c9f6d8398cf/backlog-reel-telephone-el-doctor/cover.jpg",
-   "caption": "الدكتور جوه مع مريض… وتليفونه مبيبطّلش 📱\n«مريض الساعة 9 كان واخد علاج إيه آخر مرة؟»\n«مريض بيقول إنه دفع المرة اللي فاتت»\n«مش لاقية رقم مدام منى»\n\nكل الأسئلة دي إجابتها موجودة… لو متسجلة صح.\nفي Aura Clinic CRM ملفات المرضى موجودة في كل الباقات، والمواعيد والفواتير من باقة Starter وأعلى.\n\nابعته للسكرتيرة بتاعتك 😄\nتابعنا عشان كل يوم حاجة تسهّل إدارة عيادتك.\nابعتلنا وهنرد على كل استفساراتك.\n\n#إدارة_العيادات #سكرتيرة_عيادة #دكتور #عيادات",
-   "note": "جاهز. مناسب لأسبوع ملف المريض أو أي يوم ريل موشن."
+   "caption": "الدكتور جوه مع مريض… وتليفونه مبيبطّلش 📱\n«مريض الساعة 9 كان واخد علاج إيه آخر مرة؟»\n«مريض بيقول إنه دفع المرة اللي فاتت»\n«مش لاقية رقم مدام منى»\n\nكل الأسئلة دي إجابتها موجودة… لو متسجلة صح.\nفي Aura Clinic CRM ملفات المرضى موجودة في كل الباقات، والمواعيد والفواتير من باقة Starter وأعلى.\n\nابعته للسكرتيرة بتاعتك 😄\nتابعنا عشان كل يوم حاجة تسهّل إدارة عيادتك.\nابعتلنا وهنرد على كل استفساراتك.\n\n#إدارة_العيادات #سكرتيرة_عيادة #دكتور #عيادات"
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "story",
+   "type": "story_video",
+   "video_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-05-story-video/reel.mp4",
+   "image_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-05-story/01.jpg"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "feed",
+   "type": "carousel",
+   "title": "5 جمل من المريض معناها إنه مش راجع",
+   "image_urls": [
+    "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-06-el-mareed-mesh-rage3/01.jpg",
+    "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-06-el-mareed-mesh-rage3/02.jpg",
+    "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-06-el-mareed-mesh-rage3/03.jpg",
+    "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-06-el-mareed-mesh-rage3/04.jpg",
+    "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-06-el-mareed-mesh-rage3/05.jpg",
+    "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-06-el-mareed-mesh-rage3/06.jpg",
+    "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-06-el-mareed-mesh-rage3/07.jpg"
+   ],
+   "caption": "لما المريض يقول جملة من دول، غالبًا مش هيرجع تاني:\n\n1. «أنا مستني بقالي ساعة ومحدش قالي حاجة»\n2. «هو أنا لازم أحكي كل حاجة من الأول؟»\n3. «أنا افتكرت المتابعة لوحدي»\n4. «الفاتورة دي فيها إيه؟»\n5. «بكلمكم ومحدش بيرد»\n\nوالحل في كل واحدة بسيط، اسحب وشوفه.\nفي Aura Clinic CRM ملف المريض والإشعارات في كل الباقات، والمواعيد والفواتير من باقة Starter وأعلى.\n\nأنهي جملة سمعتها أكتر في عيادتك؟ اكتب رقمها في الكومنتات.\nاحفظ البوست، وابعته لفريق الاستقبال.\nتابعنا عشان كل يوم حاجة تسهّل إدارة عيادتك.\nابعتلنا وهنرد على كل استفساراتك.\n\n#تجربة_المريض #سكرتارية_طبية #إدارة_العيادات #عيادات"
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "story",
+   "type": "story_video",
+   "video_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-06-story-video/reel.mp4",
+   "image_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-06-story/01.jpg"
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "feed",
+   "type": "reel",
+   "source": "real",
+   "title": "ريل حقيقي: دقيقة مع دكتور",
+   "inbox_prefix": "2026-12-07",
+   "hook": "أصعب حاجة في إدارة العيادة|كانت إيه في أول سنة؟",
+   "caption": "سألنا دكتور: أصعب حاجة في إدارة العيادة كانت إيه في أول سنة؟ 🎙️\nاسمع رده بكلامه هو.\n\nوإنت، أصعب حاجة قابلتك كانت إيه؟ اكتبها في الكومنتات، يمكن تبقى سؤال الحلقة الجاية.\nابعت الفيديو لدكتور لسه فاتح عيادته.\nتابعنا عشان كل يوم حاجة تسهّل إدارة عيادتك.\nابعتلنا وهنرد على كل استفساراتك.\n\n#إدارة_العيادات #دكتور #عيادات #مراكز_طبية",
+   "note": "قالب 3 في ملف السكريبتات (دقيقة مع دكتور، Collab). لازم موافقة الدكتور المكتوبة قبل النشر، ومن غير رأي مكتوب في Aura. لو السؤال اللي اتصور مختلف، عدّلوا الهوك وأول سطر في الكابشن. ضيفوا الدكتور كـ Collaborator من التطبيق لو النشر الأوتوماتيك مقدرش.",
+   "fallback": {
+    "title": "ريل موشن: احسبها… كام ورقة في السنة؟",
+    "type": "reel",
+    "source": "motion",
+    "video_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-07-reel-ehsebha-malafat/reel.mp4",
+    "cover_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-07-reel-ehsebha-malafat/cover.jpg",
+    "caption": "كام ورقة بتتفتح في عيادتك في السنة؟ 📂\nاحسبها: عدد مرضاك في اليوم × 26 يوم شغل في الشهر (لو بتشتغل 6 أيام في الأسبوع) × 12 شهر.\n\nكل ورقة فيهم لازم تتلاقي في ثانية لما المريض يرجع.\nفي Aura Clinic CRM ملف المريض بيتفتح بالبحث بالاسم، وملفات المرضى متاحة في كل الباقات.\n\nطلع معاك كام؟ اكتب الرقم في الكومنتات، وابعت الفيديو لشريكك.\nتابعنا عشان كل يوم حاجة تسهّل إدارة عيادتك.\nابعتلنا وهنرد على كل استفساراتك.\n\n#ملف_المريض #إدارة_العيادات #عيادات #دكتور"
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "story",
+   "type": "story_video",
+   "video_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-07-story-video/reel.mp4",
+   "image_url": "https://raw.githubusercontent.com/Hedyia/mario-plan/7d43a77f4bb2ca8e8e205c4069882800ad421a87/2026-12-07-story/01.jpg"
   }
- ]
+ ],
+ "backlog": []
 }
