@@ -1,0 +1,432 @@
+{
+ "posts": [
+  {
+   "slug": "2026-12-08-anhi-ba2a",
+   "format": "feed",
+   "theme": "violet",
+   "slides": [
+    {
+     "type": "cover",
+     "kicker": "دليل سريع من غير لف",
+     "title": [
+      "أنهي باقة",
+      "تناسب",
+      "عيادتك؟"
+     ],
+     "title_size": 118,
+     "hl": "last",
+     "sub": "5 باقات، والفرق بينهم في عدد المستخدمين والمزايا. اسحب وشوف عيادتك فين."
+    },
+    {
+     "type": "single",
+     "dark": false,
+     "kicker": "Doctor",
+     "title": [
+      "لدكتور شغال",
+      "لوحده"
+     ],
+     "title_size": 96,
+     "top": 300,
+     "blocks": [
+      {
+       "k": "text",
+       "html": "<b style=\"color:var(--ink)\">مستخدم واحد وفرع واحد.</b>",
+       "size": 50,
+       "mt": 56
+      },
+      {
+       "k": "text",
+       "html": "ملفات المرضى وبروفايل المريض والإشعارات.",
+       "size": 46,
+       "mt": 24
+      }
+     ],
+     "footer": "1 من 5"
+    },
+    {
+     "type": "single",
+     "dark": false,
+     "kicker": "Starter",
+     "title": [
+      "لعيادة فيها",
+      "دكتور وسكرتيرة"
+     ],
+     "title_size": 96,
+     "top": 300,
+     "blocks": [
+      {
+       "k": "text",
+       "html": "<b style=\"color:var(--ink)\">لحد 3 مستخدمين.</b>",
+       "size": 50,
+       "mt": 56
+      },
+      {
+       "k": "text",
+       "html": "كل اللي في <span class=\"ltr\" style=\"white-space:nowrap\">Doctor</span>، ومعاه لوحة التحكم والمواعيد والفواتير.",
+       "size": 46,
+       "mt": 24
+      }
+     ],
+     "footer": "2 من 5"
+    },
+    {
+     "type": "single",
+     "dark": false,
+     "kicker": "Business",
+     "title": [
+      "لعيادة عندها",
+      "مخزن ومصروفات"
+     ],
+     "title_size": 96,
+     "top": 300,
+     "blocks": [
+      {
+       "k": "text",
+       "html": "<b style=\"color:var(--ink)\">لحد 4 مستخدمين.</b>",
+       "size": 50,
+       "mt": 56
+      },
+      {
+       "k": "text",
+       "html": "كل اللي في <span class=\"ltr\" style=\"white-space:nowrap\">Starter</span>، ومعاه المخزن والمصروفات.",
+       "size": 46,
+       "mt": 24
+      }
+     ],
+     "footer": "3 من 5"
+    },
+    {
+     "type": "single",
+     "dark": false,
+     "kicker": "Professional",
+     "title": [
+      "لمركز عايز يعرف",
+      "كل أرقامه"
+     ],
+     "title_size": 96,
+     "top": 300,
+     "blocks": [
+      {
+       "k": "text",
+       "html": "<b style=\"color:var(--ink)\">لحد 5 مستخدمين.</b>",
+       "size": 50,
+       "mt": 56
+      },
+      {
+       "k": "text",
+       "html": "كل اللي في <span class=\"ltr\" style=\"white-space:nowrap\">Business</span>، ومعاه التقارير والمحاسبة والرواتب والحضور والانصراف.",
+       "size": 46,
+       "mt": 24
+      }
+     ],
+     "footer": "4 من 5"
+    },
+    {
+     "type": "single",
+     "dark": false,
+     "kicker": "Multi Branch",
+     "title": [
+      "لعيادة ليها",
+      "أكتر من فرع"
+     ],
+     "title_size": 96,
+     "top": 300,
+     "blocks": [
+      {
+       "k": "text",
+       "html": "<b style=\"color:var(--ink)\">لحد 6 مستخدمين و3 فروع.</b>",
+       "size": 50,
+       "mt": 56
+      },
+      {
+       "k": "text",
+       "html": "كل المزايا اللي فاتت، في باقة واحدة.",
+       "size": 46,
+       "mt": 24
+      }
+     ],
+     "footer": "5 من 5"
+    },
+    {
+     "type": "cta",
+     "title": [
+      "الباقة الصح",
+      "على مقاس عيادتك"
+     ],
+     "title_size": 92,
+     "body_html": "مش محتاج أكبر باقة، محتاج اللي يناسب عيادتك النهارده. ابعتلنا عدد الدكاترة والسكرتارية والفروع عندك، ونقولك تبدأ بأنهي واحدة.",
+     "footer": "احفظ البوست"
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-10-el-mortab-na2es",
+   "format": "feed",
+   "theme": "charcoal",
+   "slides": [
+    {
+     "type": "chat",
+     "kicker": "جروب العيادة، يوم 3 في الشهر",
+     "names": {
+      "n": "منى، التمريض",
+      "r": "الإدارة"
+     },
+     "msgs": [
+      [
+       "n",
+       "مرتبي الشهر ده ناقص… ليه؟"
+      ],
+      [
+       "r",
+       "عشان التأخير"
+      ],
+      [
+       "n",
+       "أنا اتأخرت يوم واحد بس!"
+      ],
+      [
+       "r",
+       "هرجع للدفتر تاني وأرد عليكي"
+      ]
+     ],
+     "punch_html": "مع <span class=\"ltr\" style=\"font-weight:600;color:#fff;white-space:nowrap\">Aura Clinic CRM</span> الرد بيبقى قدامك، من غير دفتر.<br><span style=\"opacity:.8;font-size:30px\">الحضور والانصراف والرواتب في باقتي <span class=\"ltr\" style=\"white-space:nowrap\">Professional</span> و<span class=\"ltr\" style=\"white-space:nowrap\">Multi Branch</span>.</span>",
+     "footer": ""
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-13-2abl-2027",
+   "format": "feed",
+   "theme": "rose",
+   "slides": [
+    {
+     "type": "cover",
+     "kicker": "قبل آخر السنة",
+     "title": [
+      "6 حاجات",
+      "راجعها في عيادتك",
+      "قبل 2027"
+     ],
+     "title_size": 100,
+     "hl": "last",
+     "sub": "احفظ البوست، وابدأ بواحدة كل يوم لحد آخر الشهر."
+    },
+    {
+     "type": "sticky",
+     "note": "#FEF08A",
+     "rot": -2.5,
+     "num": 1,
+     "dot": 1,
+     "dots": 6,
+     "title": "رتّب ملفات المرضى",
+     "title_size": 76,
+     "body": "كمّل الناقص: رقم التليفون، والأمراض المزمنة، وتاريخ آخر زيارة."
+    },
+    {
+     "type": "sticky",
+     "note": "#FBCFE8",
+     "rot": 2,
+     "num": 2,
+     "dot": 2,
+     "dots": 6,
+     "title": "اقفل حسابات السنة",
+     "title_size": 76,
+     "body": "اجمع الإيرادات والمصروفات، واعرف صافي ربحك قبل يناير."
+    },
+    {
+     "type": "sticky",
+     "note": "#BBF7D0",
+     "rot": -2.5,
+     "num": 3,
+     "dot": 3,
+     "dots": 6,
+     "title": "اعمل جرد للمخزن",
+     "title_size": 76,
+     "body": "عدّ الأصناف، وشيل اللي صلاحيته خلصت أو قرّبت تخلص."
+    },
+    {
+     "type": "sticky",
+     "note": "#FED7AA",
+     "rot": 2,
+     "num": 4,
+     "dot": 4,
+     "dots": 6,
+     "title": "اتفق مع فريقك على 2027",
+     "title_size": 68,
+     "body": "مواعيد الحضور والإجازات مكتوبة ومتفق عليها من الأول."
+    },
+    {
+     "type": "sticky",
+     "note": "#DDD6FE",
+     "rot": -2.5,
+     "num": 5,
+     "dot": 5,
+     "dots": 6,
+     "title": "كلّم مرضى المتابعة",
+     "title_size": 76,
+     "body": "اللي معاد متابعته فات ومجاش، فكّره قبل آخر الشهر."
+    },
+    {
+     "type": "sticky",
+     "note": "#BAE6FD",
+     "rot": 2,
+     "num": 6,
+     "dot": 6,
+     "dots": 6,
+     "title": "اختار حاجة واحدة تتغير",
+     "title_size": 68,
+     "body": "الدفتر؟ الإكسيل؟ الملفات الورق؟ ابدأ السنة بخطوة واحدة واضحة."
+    },
+    {
+     "type": "cta",
+     "title": [
+      "ابدأ 2027",
+      "بعيادة مترتبة"
+     ],
+     "title_size": 96,
+     "body_html": "في <span class=\"ltr\" style=\"font-weight:600;color:#fff;white-space:nowrap\">Aura Clinic CRM</span>: ملفات المرضى في كل الباقات، والمخزن من باقة <span class=\"ltr\" style=\"white-space:nowrap\">Business</span>، والتقارير والحضور والانصراف في <span class=\"ltr\" style=\"white-space:nowrap\">Professional</span> و<span class=\"ltr\" style=\"white-space:nowrap\">Multi Branch</span>.",
+     "footer": "احفظ البوست"
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-08-story",
+   "format": "story",
+   "theme": "blue",
+   "slides": [
+    {
+     "type": "story",
+     "kicker": "سؤال النهارده",
+     "title": [
+      "مين بيشتغل معاك",
+      "في العيادة؟"
+     ],
+     "title_size": 84,
+     "options": [
+      "1. أنا لوحدي",
+      "2. أنا وسكرتيرة",
+      "3. فريق وأكتر من دكتور"
+     ],
+     "ask": "رد علينا برقم اختيارك في الرسايل."
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-09-story",
+   "format": "story",
+   "theme": "teal",
+   "slides": [
+    {
+     "type": "storytip",
+     "kicker": "نصيحة النهارده",
+     "title": [
+      "اكتب مواعيد الشغل",
+      "واتفق عليها"
+     ],
+     "title_size": 76,
+     "body": "لما معاد الحضور مكتوب ومتفق عليه من الأول، التأخير بيبقى ليه مقياس، مش رأي.",
+     "style": "sticky",
+     "note": "#FEF08A"
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-10-story",
+   "format": "story",
+   "theme": "rose",
+   "slides": [
+    {
+     "type": "story",
+     "kicker": "سؤال النهارده",
+     "title": [
+      "مرتبات فريقك",
+      "بتتحسب إزاي؟"
+     ],
+     "title_size": 96,
+     "options": [
+      "1. ورقة وقلم",
+      "2. إكسيل",
+      "3. سيستم"
+     ],
+     "ask": "رد علينا برقم اختيارك في الرسايل."
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-11-story",
+   "format": "story",
+   "theme": "coral",
+   "slides": [
+    {
+     "type": "storytip",
+     "kicker": "نصيحة النهارده",
+     "title": [
+      "قبل آخر السنة",
+      "كمّل الملفات الناقصة"
+     ],
+     "title_size": 76,
+     "body": "رقم تليفون غلط أو حساسية مش مكتوبة ممكن تعمل مشكلة في أول زيارة السنة الجاية."
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-12-story",
+   "format": "story",
+   "theme": "violet",
+   "slides": [
+    {
+     "type": "storytip",
+     "kicker": "الأسبوع ده على الحساب",
+     "title": [
+      "فريق العيادة",
+      "وتقفيل السنة"
+     ],
+     "title_size": 96,
+     "body": "نصايح للحضور والمرتبات، وإزاي تبدأ 2027 وعيادتك مترتبة. تابعنا عشان متفوتكش."
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-13-story",
+   "format": "story",
+   "theme": "charcoal",
+   "slides": [
+    {
+     "type": "story",
+     "kicker": "سؤال النهارده",
+     "title": [
+      "أول حاجة هتغيرها",
+      "في عيادتك في 2027؟"
+     ],
+     "title_size": 84,
+     "options": [
+      "1. المواعيد",
+      "2. ملفات المرضى",
+      "3. الحسابات",
+      "4. المخزن"
+     ],
+     "ask": "رد علينا برقم اختيارك في الرسايل."
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-14-story",
+   "format": "story",
+   "theme": "blue",
+   "slides": [
+    {
+     "type": "storytip",
+     "kicker": "نصيحة النهارده",
+     "title": [
+      "قسّم الشغل",
+      "على فريقك بوضوح"
+     ],
+     "title_size": 76,
+     "body": "كل واحد عارف هو مسؤول عن إيه: الحجز، والفواتير، والمخزن. كده محدش يقول «كنت فاكر حد تاني عملها».",
+     "style": "sticky",
+     "note": "#BBF7D0"
+    }
+   ]
+  }
+ ]
+}
