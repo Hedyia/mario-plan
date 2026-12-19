@@ -1,0 +1,375 @@
+{
+ "posts": [
+  {
+   "slug": "2026-12-22-hagz-bel-telephone",
+   "format": "feed",
+   "theme": "teal",
+   "slides": [
+    {
+     "type": "cover",
+     "kicker": "للي بيرد على تليفون العيادة",
+     "title": [
+      "6 أسئلة",
+      "وإنت بتحجز",
+      "في التليفون"
+     ],
+     "title_size": 104,
+     "hl": "last",
+     "sub": "المعلومة اللي بتتنسي في المكالمة بتبان يوم الكشف. اسحب وشوف."
+    },
+    {
+     "type": "sticky",
+     "num": 1,
+     "dot": 1,
+     "dots": 6,
+     "title": "الاسم بالكامل",
+     "title_size": 80,
+     "body": "مش «أستاذ محمد» بس. الاسم الكامل بيمنع إن ملفين يتلخبطوا في بعض.",
+     "note": "#FEF08A",
+     "rot": -2.5
+    },
+    {
+     "type": "sticky",
+     "num": 2,
+     "dot": 2,
+     "dots": 6,
+     "title": "رقم موبايل صحيح",
+     "title_size": 80,
+     "body": "اقرأه تاني بصوت عالي والمريض معاك.",
+     "note": "#BBF7D0",
+     "rot": 2
+    },
+    {
+     "type": "sticky",
+     "num": 3,
+     "dot": 3,
+     "dots": 6,
+     "title": "أول مرة ولا متابعة؟",
+     "title_size": 80,
+     "body": "عشان تحجزله المدة اللي محتاجها، مش نفس مدة كل الكشوفات.",
+     "note": "#BFDBFE",
+     "rot": -2
+    },
+    {
+     "type": "sticky",
+     "num": 4,
+     "dot": 4,
+     "dots": 6,
+     "title": "جاي في إيه؟",
+     "title_size": 80,
+     "body": "سبب الزيارة في كلمتين بيجهّز الدكتور قبل ما المريض يدخل.",
+     "note": "#FBCFE8",
+     "rot": 2.5
+    },
+    {
+     "type": "sticky",
+     "num": 5,
+     "dot": 5,
+     "dots": 6,
+     "title": "عند دكتور مين؟",
+     "title_size": 80,
+     "body": "لو العيادة فيها أكتر من دكتور، اسم الدكتور يتكتب مع المعاد.",
+     "note": "#FED7AA",
+     "rot": -2.5
+    },
+    {
+     "type": "sticky",
+     "num": 6,
+     "dot": 6,
+     "dots": 6,
+     "title": "كرّر المعاد قبل ما تقفل",
+     "title_size": 80,
+     "body": "«يبقى الحد الساعة 10:30 الصبح». جملة واحدة بتمنع لخبطة كبيرة.",
+     "note": "#DDD6FE",
+     "rot": 2
+    },
+    {
+     "type": "cta",
+     "title": [
+      "دقيقة في المكالمة",
+      "بتوفر عليك",
+      "يوم كشف ملخبط"
+     ],
+     "title_size": 84,
+     "body_html": "في <span class=\"ltr\" style=\"font-weight:600;color:#fff;white-space:nowrap\">Aura Clinic CRM</span> ملفات المرضى متاحة في كل الباقات، والمواعيد من باقة <span class=\"ltr\" style=\"white-space:nowrap\">Starter</span> وما فوق.",
+     "footer": "ابعته للي بيرد على التليفون"
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-24-2afl-el-youm",
+   "format": "feed",
+   "theme": "blue",
+   "slides": [
+    {
+     "type": "compare",
+     "title": [
+      "قفل حساب اليوم…",
+      "بياخد منك قد إيه؟"
+     ],
+     "title_size": 76,
+     "a": {
+      "label": "آخر اليوم",
+      "name": "بالدفتر",
+      "items": [
+       "تعدّ الإيصالات واحد واحد",
+       "تجمع بالآلة الحاسبة",
+       "الرقم مش مطابق للدرج",
+       "تأجلها لبكرة"
+      ]
+     },
+     "b": {
+      "label": "آخر اليوم",
+      "name": "بالسيستم",
+      "items": [
+       "كل كشف بفاتورته",
+       "فواتير اليوم متسجلة",
+       "كل فاتورة باسم المريض",
+       "تقفل وتروّح"
+      ]
+     },
+     "bottom_html": "في <span class=\"ltr\" style=\"font-weight:600;color:var(--ink);white-space:nowrap\">Aura Clinic CRM</span> الفواتير متاحة من باقة <span class=\"ltr\" style=\"white-space:nowrap\">Starter</span> وما فوق.",
+     "footer": "إنت بتقفل بإيه؟"
+    },
+    {
+     "type": "cta",
+     "title": [
+      "تقفل اليوم",
+      "وتروّح"
+     ],
+     "title_size": 96,
+     "body_html": "في <span class=\"ltr\" style=\"font-weight:600;color:#fff;white-space:nowrap\">Aura Clinic CRM</span> الفواتير متاحة من باقة <span class=\"ltr\" style=\"white-space:nowrap\">Starter</span> وما فوق، والتقارير والمحاسبة في باقتي <span class=\"ltr\" style=\"white-space:nowrap\">Professional</span> و <span class=\"ltr\" style=\"white-space:nowrap\">Multi Branch</span>.",
+     "footer": "ابعته للي بيقفل الحساب عندك"
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-27-shakwa-el-mareed",
+   "format": "feed",
+   "theme": "charcoal",
+   "slides": [
+    {
+     "type": "cover",
+     "kicker": "لما مريض يشتكي",
+     "title": [
+      "6 خطوات",
+      "تتعامل بيها",
+      "مع الشكوى"
+     ],
+     "title_size": 104,
+     "hl": "last",
+     "sub": "الشكوى مش مشكلة… المشكلة لو اتنست. اسحب وشوف تعمل إيه."
+    },
+    {
+     "type": "item",
+     "shape": "square",
+     "num": 1,
+     "dot": 1,
+     "dots": 6,
+     "title": "اسمعه للآخر",
+     "title_size": 80,
+     "body": "متقاطعش، ومتبررش في نص الكلام. المريض عايز يحس إن حد سامعه."
+    },
+    {
+     "type": "item",
+     "shape": "square",
+     "num": 2,
+     "dot": 2,
+     "dots": 6,
+     "title": "اعتذر عن اللي حصل",
+     "title_size": 80,
+     "body": "الاعتذار مش اعتراف بغلطة كبيرة. ده احترام لوقته وتعبه."
+    },
+    {
+     "type": "item",
+     "shape": "square",
+     "num": 3,
+     "dot": 3,
+     "dots": 6,
+     "title": "اسأله: إيه اللي يرضيك؟",
+     "title_size": 80,
+     "body": "ساعات الحل أبسط من اللي في دماغك: معاد أبدر، أو مكالمة من الدكتور."
+    },
+    {
+     "type": "item",
+     "shape": "square",
+     "num": 4,
+     "dot": 4,
+     "dots": 6,
+     "title": "اكتبها في ملفه",
+     "title_size": 80,
+     "body": "الشكوى وتاريخها والحل. الزيارة الجاية الفريق كله يبقى عارف."
+    },
+    {
+     "type": "item",
+     "shape": "square",
+     "num": 5,
+     "dot": 5,
+     "dots": 6,
+     "title": "رد عليه في نفس اليوم",
+     "title_size": 80,
+     "body": "حتى لو الحل محتاج وقت، قوله إمتى هتكلمه، وكلّمه فعلًا."
+    },
+    {
+     "type": "item",
+     "shape": "square",
+     "num": 6,
+     "dot": 6,
+     "dots": 6,
+     "title": "راجع الشكاوى كل شهر",
+     "title_size": 80,
+     "body": "لو نفس الشكوى بتتكرر، يبقى المشكلة في طريقة الشغل مش في المريض."
+    },
+    {
+     "type": "cta",
+     "title": [
+      "الشكوى اللي اتسمعت",
+      "واتحلت…",
+      "فرصة تانية مع المريض"
+     ],
+     "title_size": 80,
+     "body_html": "في <span class=\"ltr\" style=\"font-weight:600;color:#fff;white-space:nowrap\">Aura Clinic CRM</span> ملفات المرضى وبروفايل المريض متاحين في كل الباقات.",
+     "footer": "احفظ البوست"
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-22-story",
+   "format": "story",
+   "theme": "violet",
+   "slides": [
+    {
+     "type": "story",
+     "kicker": "سؤال النهارده",
+     "title": [
+      "المرضى بيحجزوا",
+      "عندك إزاي غالبًا؟"
+     ],
+     "title_size": 80,
+     "options": [
+      "1. بالتليفون",
+      "2. على الواتساب",
+      "3. بييجوا من غير حجز"
+     ],
+     "ask": "رد علينا برقم اختيارك في الرسايل."
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-23-story",
+   "format": "story",
+   "theme": "blue",
+   "slides": [
+    {
+     "type": "storytip",
+     "kicker": "نصيحة النهارده",
+     "title": [
+      "اكتب المعاد",
+      "في مكان واحد"
+     ],
+     "title_size": 80,
+     "body": "مش في الدفتر شوية وفي الواتساب شوية. لما المريض يسأل، الإجابة تبقى قدامك.",
+     "style": "sticky",
+     "note": "#FEF08A"
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-24-story",
+   "format": "story",
+   "theme": "coral",
+   "slides": [
+    {
+     "type": "story",
+     "kicker": "سؤال النهارده",
+     "title": [
+      "بتقفل حساب العيادة",
+      "كل قد إيه؟"
+     ],
+     "title_size": 80,
+     "options": [
+      "1. كل يوم",
+      "2. كل أسبوع",
+      "3. آخر الشهر"
+     ],
+     "ask": "رد علينا برقم اختيارك في الرسايل."
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-25-story",
+   "format": "story",
+   "theme": "teal",
+   "slides": [
+    {
+     "type": "storytip",
+     "kicker": "نصيحة النهارده",
+     "title": [
+      "متستناش آخر السنة،",
+      "اقفل كل شهر لوحده"
+     ],
+     "title_size": 80,
+     "body": "أول كل شهر اكتب الإيراد والمصروفات بتاعة الشهر اللي فات، وآخر السنة الصورة هتبقى جاهزة."
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-26-story",
+   "format": "story",
+   "theme": "rose",
+   "slides": [
+    {
+     "type": "story",
+     "kicker": "سؤال النهارده",
+     "title": [
+      "إيه أول سؤال بتسأله",
+      "قبل ما تختار سيستم؟"
+     ],
+     "title_size": 80,
+     "options": [
+      "1. مين هيدرّب الفريق؟",
+      "2. بياناتي ملك مين؟",
+      "3. هيمشي مع شغل عيادتي؟"
+     ],
+     "ask": "رد علينا برقم اختيارك في الرسايل."
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-27-story",
+   "format": "story",
+   "theme": "charcoal",
+   "slides": [
+    {
+     "type": "storytip",
+     "kicker": "الأسبوع ده على الحساب",
+     "title": [
+      "آخر أسبوع",
+      "في 2026"
+     ],
+     "title_size": 92,
+     "body": "حجز التليفون، وقفل الحسابات، وشكوى المريض، والأسئلة الصح قبل ما تختار سيستم. تابعنا عشان متفوتكش."
+    }
+   ]
+  },
+  {
+   "slug": "2026-12-28-story",
+   "format": "story",
+   "theme": "violet",
+   "slides": [
+    {
+     "type": "storytip",
+     "kicker": "نصيحة النهارده",
+     "title": [
+      "المريض اشتكى؟",
+      "اكتبها في ملفه"
+     ],
+     "title_size": 80,
+     "body": "اكتب الشكوى والحل وتاريخهم. الزيارة الجاية الفريق كله هيبقى عارف.",
+     "style": "sticky",
+     "note": "#FBCFE8"
+    }
+   ]
+  }
+ ]
+}
